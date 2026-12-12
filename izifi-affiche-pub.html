@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IZIFI - Promo poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#00e5ff;--c2:#8b5cf6;--c3:#ff2fb3}
+*{box-sizing:border-box;margin:0}
+body{background:#020409;display:flex;justify-content:center;font-family:'Space Grotesk',sans-serif;color:#e9f1ff}
+.wrap{width:1080px;height:1920px;transform-origin:top center}
+.poster{width:1080px;height:1920px;position:relative;overflow:hidden;background:radial-gradient(900px 700px at 50% 18%,#8b5cf655,transparent),radial-gradient(800px 600px at 5% 80%,#00e5ff33,transparent),radial-gradient(800px 600px at 100% 65%,#ff2fb333,transparent),#05070f;padding:60px 70px;display:flex;flex-direction:column;align-items:center}
+.poster:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%)}
+.poster>*{position:relative}
+.ad{position:absolute;top:26px;right:34px;font-size:20px;letter-spacing:3px;color:#8ea2c8;border:1px solid #33456f;border-radius:8px;padding:4px 12px}
+.pill{margin-top:20px;padding:10px 30px;border:1px solid #1b2a4d;border-radius:40px;color:var(--c1);letter-spacing:4px;font-size:24px;background:#0b1630}
+h1{font-family:Orbitron;font-weight:900;font-size:84px;line-height:1.1;text-align:center;margin-top:34px;text-transform:uppercase}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3));-webkit-background-clip:text;color:transparent}
+.sub{font-size:32px;color:#b9c8ea;margin-top:20px;text-align:center;max-width:860px}
+.ten{margin-top:34px;width:100%;border-radius:40px;padding:40px 30px;text-align:center;background:linear-gradient(135deg,#00e5ff,#8b5cf6 60%,#ff2fb3);color:#04101c;box-shadow:0 0 90px #00e5ff88}
+.ten small{font-family:Orbitron;font-weight:800;font-size:34px;letter-spacing:6px}
+.ten b{display:block;font-family:Orbitron;font-weight:900;font-size:300px;line-height:1;margin:6px 0}
+.ten span{font-size:36px;font-weight:700}
+.adv{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.it{display:flex;gap:16px;align-items:center;background:#0c1224cc;border:1px solid #1b2a4d;border-radius:22px;padding:22px}
+.it i{font-style:normal;font-size:46px}.it b{display:block;font-size:27px;line-height:1.2}.it span{font-size:21px;color:#8ea2c8}
+.pay{margin-top:26px;font-size:26px;color:#b9c8ea;text-align:center}
+.cta{margin-top:44px;font-family:Orbitron;font-weight:800;font-size:50px;padding:26px 80px;border-radius:70px;color:#04101c;background:linear-gradient(90deg,var(--c1),var(--c2));box-shadow:0 0 60px #00e5ffaa;letter-spacing:3px}
+.url{margin-top:18px;font-size:34px;color:var(--c1);font-weight:700;letter-spacing:2px}
+.foot{margin-top:auto;font-size:19px;color:#6f84ad;text-align:center;line-height:1.5}
+.bar{position:fixed;top:10px;left:10px;z-index:9}.bar button{background:#00e5ff;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+@media print{.bar{display:none}@page{size:1080px 1920px;margin:0}.wrap{transform:none!important}}
+</style></head><body>
+<div class="bar"><button onclick="window.print()">PDF / Print</button></div>
+<div class="wrap" id="wrap"><div class="poster"><div class="ad">AD</div>
+<div class="pill">AI-ASSISTED CRYPTO TRADING</div>
+<h1>A crypto bot you can <em>try</em></h1>
+<div class="sub">Ready-to-use strategies. No technical knowledge needed. You set the limits.</div>
+<div class="ten"><small>START TRADING WITH ONLY</small><b>$10</b><span>minimum trading allocation</span></div>
+<div class="adv">
+<div class="it"><i>🤖</i><div><b>Ready-made strategies</b><span>Beginner friendly</span></div></div>
+<div class="it"><i>🛡️</i><div><b>You stay in control</b><span>Caps &amp; permissions you choose</span></div></div>
+<div class="it"><i>🧠</i><div><b>Multi-agent AI teams</b><span>Up to 4 trading accounts, each with its own AI agent team</span></div></div>
+<div class="it"><i>💬</i><div><b>24/7 support</b><span>Guide + direct expert contact</span></div></div>
+<div class="it"><i>🪙</i><div><b>Pay in crypto</b><span>TRX, SOL, BNB, ETH, DOGE, USDC</span></div></div>
+<div class="it"><i>🏆</i><div><b>Strategy championships</b><span>Target prize pools up to $1.5M</span></div></div>
+</div>
+<div class="cta">DISCOVER IZIFI</div>
+
+</div></div>
+<script>function fit(){var s=Math.min(1,innerWidth/1080),w=document.getElementById("wrap");w.style.transform="scale("+s+")";w.style.marginBottom=(-(1-s)*1920)+"px"}fit();addEventListener("resize",fit)</script></body></html>
